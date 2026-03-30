@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="team_sort_options">
+        <item>Sort by Name</item>
+        <item>Sort by Country</item>
+        <item>Sort by League</item>
+    </string-array>
+
+    <string-array name="player_sort_options">
+        <item>Sort by Name</item>
+        <item>Sort by Position</item>
+        <item>Sort by Team</item>
+    </string-array>
+
+    <string-array name="match_sort_options">
+        <item>Sort by Home Team</item>
+        <item>Sort by Away Team</item>
+        <item>Sort by League</item>
+    </string-array>
+</resources>
